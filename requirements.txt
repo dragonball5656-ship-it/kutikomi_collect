@@ -1,0 +1,6 @@
+# 口コミ分析ツール 依存パッケージ
+# pip install -r requirements.txt でインストール
+
+matplotlib>=3.7.0   # グラフ描画（必須）
+requests>=2.31.0    # Google Places API 通信（必須）
+janome>=0.5.0       # 日本語形態素解析（推奨・なくても動作します）
